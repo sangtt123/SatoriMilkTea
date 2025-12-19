@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satori Milk Tea - Tinh Hoa Trà Việt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --color-gold: #E7B433;
+            --color-coffee: #3D2B1F;
+        }
+        * {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif !important;
+        }
+        body {
+            scroll-behavior: smooth;
+            background-color: #FFFDF5;
+            color: #2D241E;
+            -webkit-font-smoothing: antialiased;
+        }
+        ::selection {
+            background-color: var(--color-coffee);
+            color: var(--color-gold);
+        }
+        
+        h1, h2, h3, h4, .brand-font {
+            font-family: 'Playfair Display', serif !important;
+        }
+
+        .transition-all {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .tracking-editorial {
+            letter-spacing: 0.15em;
+        }
+        
+        /* Tối ưu hóa việc hiển thị chữ */
+        p {
+            line-height: 1.7;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="text-stone-900">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
